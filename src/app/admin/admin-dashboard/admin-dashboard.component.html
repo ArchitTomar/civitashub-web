@@ -1,0 +1,18 @@
+<div class="min-h-screen flex bg-night text-white">
+
+  <!-- SIDEBAR -->
+  <div class="w-64 bg-gray-900 p-6 space-y-4">
+    <h2 class="text-xl font-bold text-aurora mb-6">Admin Panel</h2>
+
+    <a routerLink="add-project" class="block hover:text-aurora">➕ Add Project</a>
+    <a routerLink="add-client" class="block hover:text-aurora">➕ Add Client</a>
+    <a routerLink="contacts" class="block hover:text-aurora">📩 View Contacts</a>
+    <a routerLink="subscribers" class="block hover:text-aurora">📬 View Subscribers</a>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="flex-1 p-10 bg-gray-800">
+    <router-outlet></router-outlet>
+  </div>
+
+</div>
